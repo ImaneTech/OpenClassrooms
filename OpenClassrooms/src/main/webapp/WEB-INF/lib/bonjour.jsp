@@ -8,11 +8,8 @@
 </head>
 <body>
 <%@ include file="menu.jsp" %>
-<p>Bonjour 
-<%
-String name =(String) request.getAttribute("name");
-out.println(name);
-%>
+<p>Bonjour ${ empty name ? '': name}
 </p>
+<p>${ noms [1]}</p>
 </body>
 </html>
