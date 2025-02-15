@@ -8,8 +8,7 @@
 </head>
 <body>
 <%@ include file="menu.jsp" %>
-<p>Bonjour ${ empty name ? '': name}
-</p>
-<p>${ noms [1]}</p>
+<p>Bonjour ${ auteur.prenom } ${auteur.nom }</p>
+<p>${auteur.actif ? 'Vous etes tres Actif !':'Vous etes inactif!' } </p>
 </body>
 </html>
