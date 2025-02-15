@@ -26,7 +26,7 @@ public class Test extends HttpServlet {
 	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
 	 */
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		request.setAttribute("heure","soir");
+		request.setAttribute("heure","soir ");
 		this.getServletContext().getRequestDispatcher("/WEB-INF/lib/bonjour.jsp").forward(request,response);
 	}
 
