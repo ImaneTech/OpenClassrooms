@@ -1,4 +1,4 @@
-package com.web;
+package com.otest.servlets;
 
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
@@ -8,16 +8,17 @@ import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
 /**
- * Servlet implementation class servlet
+ * Servlet implementation class Test
  */
-@WebServlet("/servlet")
-public class servlet extends HttpServlet {
+@WebServlet("/Test")
+public class Test extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-
+       
     /**
-     * Default constructor. 
+     * @see HttpServlet#HttpServlet()
      */
-    public servlet() {
+    public Test() {
+        super();
         // TODO Auto-generated constructor stub
     }
 
@@ -25,8 +26,8 @@ public class servlet extends HttpServlet {
 	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
 	 */
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		// TODO Auto-generated method stub
-		response.getWriter().append("Served at: ").append(request.getContextPath());
+		request.setAttribute("heure","soir");
+		this.getServletContext().getRequestDispatcher("/WEB-INF/lib/bonjour.jsp").forward(request,response);
 	}
 
 	/**
